@@ -15,7 +15,7 @@ async-stream = "0.3"
 axum = { version = "0.8", features = ["multipart"] }
 clap = { version = "4", features = ["derive"] }
 eventsource-stream = "0.2"
-figment = { version = "0.10", features = ["toml", "env"] }
+figment = { version = "0.11", features = ["toml", "env"] }
 futures-util = { version = "0.3", default-features = false, features = ["std"] }
 hex = "0.4"
 ipnet = { version = "2", features = ["serde"] }
@@ -43,7 +43,7 @@ utoipa = { version = "6", features = ["axum_extras"] }
 utoipa-axum = "0.3"
 
 [dev-dependencies]
-figment = { version = "0.10", features = ["toml", "env", "test"] }
+figment = { version = "0.11", features = ["toml", "env", "test"] }
 http-body-util = "0.1"
 tempfile = "3"
 regex = "1"
